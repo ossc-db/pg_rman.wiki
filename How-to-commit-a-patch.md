@@ -46,9 +46,10 @@ $ git cherry-pick ${commit_hash_value}
 $ git status
 $ git add ${the_resolved_files}
 $ git cherry-pick --continue
-$ git log --oneline | head   # check the latest commit
-$ git diff HEAD^ HEAD
 
+# check the latest commit
+$ git log --oneline | head
+$ git diff HEAD^ HEAD
 
 # apply the diff to the another branch
 $ git push oss ${the_branch_you_want_to_apply}

@@ -51,5 +51,5 @@ $ git diff HEAD^ HEAD
 
 
 # apply the diff to the another branch
-$ git push oss
+$ git push oss ${the_branch_you_want_to_apply}
 ```

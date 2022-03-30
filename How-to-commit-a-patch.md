@@ -32,21 +32,6 @@ origin  https://github.com/mikecaat/pg_rman.git (push)
 oss     https://github.com/ossc-db/pg_rman.git (fetch)
 oss     https://github.com/ossc-db/pg_rman.git (push)
 
-$ git checkout ${the_branch_you_merged}
-$ git pull --rebase oss
-$ git log --oneline | head   # check the commit hash value
-
-# apply another branches
-$ git checkout ${another_branch_you_want_to_apply}
-$ git pull --rebase oss
-$ git cherry-pick ${commit_hash_value}
-
-# Resolve if conflicts occurs
-# fix conficts in your editor.
-$ git status
-$ git add ${the_resolved_files}
-$ git cherry-pick --continue
-
 # check the latest commit
 $ git log --oneline | head
 $ git diff HEAD^ HEAD

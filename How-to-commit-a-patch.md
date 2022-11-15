@@ -11,7 +11,7 @@ oss     https://github.com/ossc-db/pg_rman.git (fetch)
 oss     https://github.com/ossc-db/pg_rman.git (push)
 
 $ git checkout ${the_branch_you_merged}
-$ git pull --rebase oss
+$ git pull --rebase oss ${the_branch_you_merged}
 $ git log --oneline | head   # check the commit hash value
 
 # apply another branches
